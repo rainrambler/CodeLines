@@ -19,4 +19,4 @@ path = "src/main.rs"
 [dependencies]
 clap = { version = "4", features = ["derive"] }
 ignore = "0.4"
-colored = "2"
+colored = "3"

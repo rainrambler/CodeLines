@@ -12,7 +12,7 @@ eframe = { version = "0.37", default-features = false, features = [
     "glow",
 ] }
 egui_extras = { version = "0.37", default-features = false }
-rfd = "0.17"
+rfd = "0.18"
 
 [target.'cfg(windows)'.build-dependencies]
 embed-resource = "3"
