@@ -123,7 +123,8 @@ pub fn apply(ctx: &egui::Context, dark: bool) {
     visuals.widgets.hovered.bg_stroke = Stroke::new(1.0, ACCENT.gamma_multiply(0.75));
     visuals.widgets.active.bg_stroke = Stroke::new(1.0, ACCENT);
     visuals.widgets.open.bg_stroke = Stroke::new(1.0, border);
-    visuals.striped = true;
+    visuals.grid.striped = true;
+    visuals.table.striped = true;
 
     let theme = if dark { Theme::Dark } else { Theme::Light };
     ctx.set_theme(if dark {
